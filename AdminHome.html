@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin | User Health Profile</title>
+    <link rel="stylesheet" href="admin.css">
+    <style>
+        
+    </style>
+</head>
+<body>
+
+<div class="admin-wrapper">
+
+    <header class="admin-header">
+        <h1>Admin – User Health Profile</h1>
+        <p>Review submitted health data</p>
+    </header>
+
+    <section class="profile-card">
+
+        <div class="profile-top">
+            <div class="avatar">👤</div>
+            <div>
+                <h2 id="userName">User Name</h2>
+                <span id="userMeta">Age | Gender</span>
+            </div>
+        </div>
+
+        <div class="data-list" id="adminData">
+            <!-- JS injects data here -->
+        </div>
+
+        <button class="refresh-btn" onclick="location.reload()">Refresh Data</button>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Diet Planner - Signup</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #6dd5ed, #2193b0);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .signup-box {
+            background: #ffffff;
+            padding: 30px;
+            width: 350px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .signup-box h2 {
+            text-align: center;
+            color: #2193b0;
+            margin-bottom: 20px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #2193b0;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #1769aa;
+        }
+
+        .footer-text {
+            text-align: center;
+            margin-top: 12px;
+            font-size: 14px;
+        }
+
+        .footer-text a {
+            color: #2193b0;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="signup-box">
+    <h2>Diet Planner Signup</h2>
+
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email Address" required>
+    <input type="password" placeholder="Password" required>
+    <input type="number" placeholder="Age" required>
+
+    <select>
+        <option>Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+    </select>
+
+    <input type="number" placeholder="Height (cm)">
+    <input type="number" placeholder="Weight (kg)">
+
+    <select>
+        <option>Diet Preference</option>
+        <option>Vegetarian</option>
+        <option>Non-Vegetarian</option>
+        <option>Vegan</option>
+    </select>
+
+    <select>
+        <option>Fitness Goal</option>
+        <option>Weight Loss</option>
+        <option>Weight Gain</option>
+        <option>Maintain Fitness</option>
+    </select>
+
+    <button>Sign Up</button>
+
+    <div class="footer-text">
+        Already have an account? <a href="UL.html">Login</a>
+    </div>
+</div>
+
+</body>
+</html>

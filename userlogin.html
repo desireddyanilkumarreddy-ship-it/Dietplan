@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Health Details</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<h1>User Health Assessment</h1>
+
+<form id="userForm">
+
+<input placeholder="Full Name" id="name" required>
+<input placeholder="Age" id="age" type="number">
+<select id="gender">
+    <option>Male</option>
+    <option>Female</option>
+    <option>Other</option>
+</select>
+
+<input placeholder="Height (cm)" id="height">
+<input placeholder="Weight (kg)" id="weight">
+<input placeholder="BMI (optional)" id="bmi">
+
+<textarea placeholder="Allergies" id="allergies"></textarea>
+<textarea placeholder="Current Eating Habits" id="habits"></textarea>
+
+<select id="activity">
+    <option>Sedentary</option>
+    <option>Moderate</option>
+    <option>Active</option>
+</select>
+
+<textarea placeholder="Lifestyle (sleep, stress, routine)" id="lifestyle"></textarea>
+<textarea placeholder="Lab Results (if any)" id="labs"></textarea>
+
+<textarea placeholder="Food Preferences" id="food"></textarea>
+
+<select id="budget">
+    <option>Low</option>
+    <option>Medium</option>
+    <option>High</option>
+</select>
+
+<input placeholder="Diet Goal (fat loss, muscle gain etc)" id="goal">
+<button type="submit"><a href="UserHome.html">Submit</a></button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>

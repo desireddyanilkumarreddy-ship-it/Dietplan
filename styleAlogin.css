@@ -1,0 +1,93 @@
+body{
+    display: flex;
+    background: #78ea9c;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    color:white;
+    background: url(images/Al.webp) no-repeat center/cover;
+}
+.container{
+    margin: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 75vh;
+    width: 55vw;
+    background: rgb(53, 147, 164);
+    border-radius: 20px;
+    transition: -5s;
+    background: rgba(15, 108, 110, 0.5);
+}
+.logo{
+    margin-left: -300px;
+    height: 100px;
+    width: 100px;
+    background:white;
+    border-radius: 50px;
+    object-fit: cover;
+    background: url(images/dietimg2.avif) no-repeat center/cover;
+}
+.logo h2{
+    margin-top: 30px;
+    color: black;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+}
+.container h1{
+    margin-bottom: 7px;
+    margin-top: 0;
+}
+.box{
+    margin: 7px;
+    height: 20px;
+    width: 350px;
+    padding: 10px;
+    border: solid 2px black;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.email:hover{
+    transform: scale(1.05);
+}
+.Password :hover{
+    transform: scale(1.05);
+}
+.Login{
+    border-radius: 7px;
+    height: 20px;
+    width: 350px;
+    padding: 10px;
+    border: 2px solid black;
+    text-align: center;
+    background: rgb(42, 42, 246);
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+}
+.container a:hover{
+    transform: scale(1.04);
+    list-style-type: lower-alpha;
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+form button{
+    height: 40px;
+    background-color: blue;
+    color: white;
+    border-radius: 7px;
+    width: 373px;
+    margin-left: 8px;
+    font-size: 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
